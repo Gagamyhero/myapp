@@ -1,0 +1,1 @@
+console.log('Node.js พร้อมใช้งานแล้ว')
